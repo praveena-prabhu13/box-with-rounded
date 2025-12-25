@@ -1,0 +1,23 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #fcfbfb;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    width: 300px;
+    height: 200px;
+    background: rgb(230, 150, 150);
+    border-radius: 12px;            /* Rounded corners */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2); /* Shadow */
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;            /* Center content */
+    text-align: center;
+}
